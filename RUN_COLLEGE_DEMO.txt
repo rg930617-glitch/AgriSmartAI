@@ -1,0 +1,25 @@
+AGRISMART AI — COLLEGE DEMO BUILD
+
+1) Open PowerShell in this folder.
+2) Activate your existing virtual environment:
+   .venv\Scripts\Activate.ps1
+3) Install requirements if needed:
+   pip install -r requirements.txt
+4) IMPORTANT: This ZIP did not contain the trained model binary.
+   Copy your existing crop_disease_model.keras into:
+   app\models\crop_disease_model.keras
+   Keep app\models\class_names.json beside it.
+5) Start the app:
+   python -m flask --app wsgi run --debug --port 5001
+6) Open:
+   http://127.0.0.1:5001
+
+Admin:
+   Register a normal account first, then run:
+   python make_admin.py your-email@example.com
+
+Demo notes:
+- Crop Doctor displays the model's top five classes and scores.
+- A crop mismatch or low-confidence output remains marked uncertain.
+- The app is a college demonstration; predictions are not treatment advice.
+- Existing SQLite database is preserved if you copy this build over your project carefully.

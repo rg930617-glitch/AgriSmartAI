@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+instance/
+app/static/uploads/*
+!app/static/uploads/.gitkeep
+*.db
+
+# Downloaded pretrained weights (downloaded automatically on first scan)
+app/models/crop_disease_model.keras
